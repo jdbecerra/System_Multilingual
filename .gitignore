@@ -1,0 +1,104 @@
+# ==========================================================
+# SISTEMA OPERATIVO / EDITORES
+# ==========================================================
+
+.DS_Store
+Thumbs.db
+
+.vscode/
+.idea/
+
+*.swp
+*.tmp
+*.log
+
+
+# ==========================================================
+# ESP32 / ESP-IDF
+# translation_project
+# ==========================================================
+
+translation_project/build/
+translation_project/sdkconfig.old
+
+# Archivos temporales de CMake
+translation_project/CMakeFiles/
+translation_project/CMakeCache.txt
+
+# Archivos generados
+*.elf
+*.bin
+*.map
+
+
+# ==========================================================
+# PYTHON / SERVIDOR EDGE
+# servidor_edge
+# ==========================================================
+
+servidor_edge/.venv/
+servidor_edge/venv/
+servidor_edge/env/
+
+servidor_edge/__pycache__/
+servidor_edge/**/__pycache__/
+
+*.pyc
+*.pyo
+*.pyd
+
+.pytest_cache/
+.mypy_cache/
+
+# Audios generados durante las pruebas
+servidor_edge/audios/
+*.wav
+
+# Datos temporales / métricas locales
+*.log
+
+
+# ==========================================================
+# FLUTTER
+# app_estudiante
+# ==========================================================
+
+app_estudiante/.dart_tool/
+app_estudiante/.packages
+app_estudiante/.flutter-plugins
+app_estudiante/.flutter-plugins-dependencies
+
+app_estudiante/build/
+
+app_estudiante/android/.gradle/
+app_estudiante/android/local.properties/
+
+app_estudiante/ios/Pods/
+app_estudiante/ios/.symlinks/
+
+# Flutter generated
+app_estudiante/.pub-cache/
+
+
+# ==========================================================
+# CREDENCIALES / DATOS SENSIBLES
+# ==========================================================
+
+.env
+.env.*
+secrets.h
+credentials.h
+config_private.h
+
+*.key
+*.pem
+*.p12
+*.keystore
+*.jks
+
+
+# ==========================================================
+# ARCHIVOS DE EXPERIMENTOS GENERADOS
+# ==========================================================
+
+*.csv
